@@ -1,0 +1,7 @@
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\pruebaEnum\pruebaEnum\bin\Debug\pruebaEnum.exe.config
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\pruebaEnum\pruebaEnum\bin\Debug\pruebaEnum.exe
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\pruebaEnum\pruebaEnum\bin\Debug\pruebaEnum.pdb
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\pruebaEnum\pruebaEnum\obj\Debug\pruebaEnum.csproj.AssemblyReference.cache
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\pruebaEnum\pruebaEnum\obj\Debug\pruebaEnum.csproj.CoreCompileInputs.cache
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\pruebaEnum\pruebaEnum\obj\Debug\pruebaEnum.exe
+C:\Users\juani\Desktop\acces\UTN-PROGRAMACION\1ER-AÑO\2DO-cuatrimestre\programacion 2\C#-Programacion-II\pruebaEnum\pruebaEnum\obj\Debug\pruebaEnum.pdb
